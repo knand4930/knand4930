@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=180&section=header&text=Nand%20Kishore&fontSize=52&fontColor=e94560&fontAlignY=40&desc=Full%20Stack%20%2B%20AI%20Systems%20Engineer&descAlignY=62&descSize=20&descColor=a8b2d8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=180&section=header&text=Nand%20Kishore&fontSize=52&fontColor=e94560&fontAlignY=40&desc=Full%20Stack%20%2B%20AI%20Systems%20Engineer&descAlignY=62&descSize=20&descColor=a8b2d8" width="100%" alt="Nand Kishore - Software Engineer, Full Stack Developer and AI Systems Engineer"/>
+
+# Nand Kishore — Software Engineer · Full Stack Developer · AI Systems Engineer
+
+**Backend Engineer · Rust Developer · Python Developer · Distributed Systems · LLM & RAG Engineer — India**
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=1000&color=e94560&center=true&vCenter=true&width=720&lines=Rust+%7C+Axum+%7C+Tokio+%7C+NATS+JetStream+%7C+ClickHouse;Python+%7C+FastAPI+%7C+Django+%7C+Kafka+%7C+Kubernetes;RAG+Systems+%7C+LLM+Integration+%7C+AI+Agents;Distributed+Systems+%7C+Real-Time+Data+Infrastructure;Open+Source+Author+%7C+PyPI+Maintainer)](https://git.io/typing-svg)
 
@@ -16,15 +20,24 @@
 
 ---
 
-## About
+## About Me — Software Engineer, Full Stack Developer & AI Systems Engineer
 
-I'm a **Full Stack + AI Systems Engineer** specializing in high-performance backend engineering, distributed systems, real-time data infrastructure, and production-grade AI integration.
+I'm **Nand Kishore**, a **Software Engineer** from India working as a **Full Stack Developer** and **AI Systems Engineer**. I design and build backend systems, full stack web applications, and AI/LLM products end to end, specializing in high-performance backend engineering, distributed systems, real-time data infrastructure, and production-grade AI integration.
 
 I build scalable systems in **Rust** and **Python** — from high-throughput APIs and microservices to event-driven architectures, large-scale data pipelines processing billions of records, and LLM-powered applications. My work spans the full stack: secure REST and gRPC APIs, real-time streaming systems, analytical data stores, cloud-native infrastructure, and intelligent document processing.
 
 I contribute to open source and maintain published PyPI packages used in production.
 
 > **Currently building** [NCode](https://github.com/knand4930/ncode) — a privacy-first AI code editor with local (Ollama) + cloud LLM support, built with Rust, Tauri, React, and Python.
+
+---
+
+### What I Do
+
+- **Software Engineering** — clean, tested, production-grade code in Rust, Python, and TypeScript
+- **Full Stack Development** — React and Next.js frontends on top of FastAPI, Django, and Axum backends
+- **AI Systems Engineering** — RAG pipelines, AI agents, LLM integration, vector search, and model serving
+- **Backend & Distributed Systems** — microservices, event streaming, real-time APIs, and large-scale data pipelines
 
 ---
 
@@ -158,7 +171,7 @@ Security & Auth          ██████████████████�
 
 ---
 
-## Featured Projects
+## Featured Projects — Full Stack, AI & Backend Engineering
 
 ### [NCode](https://github.com/knand4930/ncode) — Privacy-First AI Code Editor
 
@@ -331,12 +344,12 @@ MIDDLEWARE     = [..., 'activitylog.middleware.ActivityLogMiddleware']
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=knand4930&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&include_all_commits=true&title_color=e94560&icon_color=e94560"/>
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knand4930&layout=compact&theme=midnight-purple&hide_border=true&langs_count=10&title_color=e94560"/>
+<img height="175em" alt="Nand Kishore GitHub stats" src="https://github-readme-stats.vercel.app/api?username=knand4930&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&include_all_commits=true&title_color=e94560&icon_color=e94560"/>
+<img height="175em" alt="Nand Kishore top programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knand4930&layout=compact&theme=midnight-purple&hide_border=true&langs_count=10&title_color=e94560"/>
 
-<img src="https://streak-stats.demolab.com?user=knand4930&theme=midnight-purple&hide_border=true&ring=e94560&fire=e94560&currStreakLabel=e94560" width="49%"/>
+<img alt="Nand Kishore GitHub contribution streak" src="https://streak-stats.demolab.com?user=knand4930&theme=midnight-purple&hide_border=true&ring=e94560&fire=e94560&currStreakLabel=e94560" width="49%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=knand4930&theme=react-dark&hide_border=true&area=true&color=e94560&line=e94560&point=ffffff" width="100%"/>
+<img alt="Nand Kishore GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=knand4930&theme=react-dark&hide_border=true&area=true&color=e94560&line=e94560&point=ffffff" width="100%"/>
 
 </div>
 
@@ -355,7 +368,9 @@ MIDDLEWARE     = [..., 'activitylog.middleware.ActivityLogMiddleware']
 
 ---
 
-## Get In Touch
+## Hire Me / Get In Touch
+
+Open to **Software Engineer**, **Full Stack Developer**, **Backend Engineer**, and **AI Systems Engineer** roles, remote or in India, as well as freelance and consulting work on backend, AI/LLM, and distributed systems projects.
 
 <div align="center">
 
