@@ -1,119 +1,363 @@
-<div align="center">
+# Nand Kishore — Full Stack & AI Systems Engineer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=180&section=header&text=Nand%20Kishore&fontSize=52&fontColor=e94560&fontAlignY=40&desc=Full%20Stack%20%2B%20AI%20Systems%20Engineer&descAlignY=62&descSize=20&descColor=a8b2d8" width="100%"/>
+## About Me
 
-</div>
+I'm a **Full Stack & AI Systems Engineer** specializing in high-performance backend engineering, distributed systems, real-time data infrastructure, and production-grade AI integration.
 
-<div align="center">
+I build scalable systems using Python and Rust, designing everything from high-throughput APIs and microservices to distributed event-driven architectures, large-scale data pipelines, and AI-powered applications.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=1000&color=e94560&center=true&vCenter=true&width=680&lines=Python+%7C+FastAPI+%7C+Django+%7C+Kafka+%7C+Kubernetes;RAG+Systems+%7C+LLM+Integration+%7C+Vector+Search;Scalable+Backend+Architecture+%7C+Microservices;Open+Source+Author+%7C+PyPI+Maintainer)](https://git.io/typing-svg)
+My engineering experience spans:
 
-</div>
+- High-performance backend development with **Rust, Axum, Tokio, Python, FastAPI, and Django**.
+- Distributed messaging and event-driven systems using **NATS JetStream, Apache Kafka, RabbitMQ, and Redis**.
+- Analytical and transactional databases including **ClickHouse, PostgreSQL, MySQL, MongoDB, and Redis**.
+- Real-time communication using **WebSockets, gRPC, Protocol Buffers, and asynchronous networking**.
+- AI infrastructure involving **RAG, LLM integration, vector search, embeddings, and AI agents**.
+- Cloud-native infrastructure, containerization, automation, and CI/CD.
 
-<div align="center">
+I also contribute to open source and maintain published Python packages on PyPI.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nand-kishore-2091a8227/)
-&nbsp;
-[![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/knand4930/)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/knand4930)
-&nbsp;
-![Profile Views](https://komarev.com/ghpvc/?username=knand4930&style=flat-square&color=e94560&label=Profile+Views)
-
-</div>
+**Currently building:** [NCode](https://github.com/knand4930/ncode) — a privacy-first AI code editor built with Rust, Tauri, React, and Python, supporting local and cloud LLMs.
 
 ---
 
-## About
+## Core Engineering Competencies
 
-I'm a **Full Stack + AI Systems Engineer** specializing in high-performance backend architecture, distributed data systems, and production-grade AI/ML integration. I build systems designed to operate at scale — from LLM-powered applications to Kafka-driven pipelines processing billions of records.
-
-My work spans the full engineering stack: secure REST APIs, real-time event systems, cloud-native infrastructure, and intelligent document processing. I contribute to open source and maintain published PyPI packages actively used in production.
-
-> **Currently building** [NCode](https://github.com/knand4930/ncode) — a privacy-first AI code editor with local (Ollama) + cloud LLM support, built with Rust, Tauri, React, and Python.
-
----
-
-## Core Competencies
-
-```
-Backend Engineering      ████████████████████  Django · FastAPI · Microservices · REST APIs
-AI / ML Systems          ███████████████████░  RAG · LLM Integration · BERT · XGBoost · DNN
-Distributed Systems      ██████████████████░░  Kafka · RabbitMQ · WebSockets · Async Python
-Database Engineering     ████████████████████  PostgreSQL · pgvector · SQLAlchemy · Redis
-DevOps & Cloud           ██████████████████░░  Kubernetes · Docker · AWS · GCP · Terraform
-Security & Auth          ███████████████████░  JWT · OAuth2 · CSRF · RBAC · Custom Tokens
-Data Pipelines           ██████████████████░░  ETL · Web Crawling · PDF · NLP Extraction
-```
+| Domain | Technologies & Expertise |
+|---|---|
+| Backend Engineering | Rust, Axum, Tokio, Python, FastAPI, Django, DRF |
+| Distributed Systems | NATS JetStream, Kafka, RabbitMQ, Redis Cluster |
+| Database Engineering | PostgreSQL, ClickHouse, MySQL, MongoDB, SQLite |
+| Real-Time Systems | WebSockets, gRPC, Protobuf, Async Rust |
+| Data Engineering | ETL, Distributed Crawling, Streaming, Large-Scale Ingestion |
+| AI Engineering | RAG, LLMs, Vector Search, AI Agents, Embeddings |
+| Frontend Engineering | React, Next.js, TypeScript, JavaScript, Vite |
+| Infrastructure | Docker, Kubernetes, Terraform, HAProxy, Envoy |
+| Cloud Engineering | AWS, DigitalOcean, Vercel, Cloud Storage |
+| API Architecture | REST, gRPC, Microservices, JWT, OAuth2 |
 
 ---
 
-## Tech Stack
+## Technology Stack
 
-**Languages**
+### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 
-**Backend & API**
+### Rust Ecosystem & High-Performance Backend
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
-![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=flat-square&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust)
+![Axum](https://img.shields.io/badge/Axum-000000?style=flat-square)
+![Tokio](https://img.shields.io/badge/Tokio-000000?style=flat-square)
+![Tonic](https://img.shields.io/badge/Tonic-gRPC-244C5A?style=flat-square)
+![Reqwest](https://img.shields.io/badge/Reqwest-000000?style=flat-square)
+![Hyper](https://img.shields.io/badge/Hyper-000000?style=flat-square)
 ![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
 
-**Databases & Search**
+- Asynchronous Rust and Tokio runtime
+- High-concurrency HTTP services
+- Axum REST API development
+- gRPC services using Tonic
+- Protocol Buffers and binary communication
+- WebSocket-based real-time systems
+- Concurrent web crawling and ingestion
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
+### Python Backend & API Engineering
 
-**AI / ML**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy)
+![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=flat-square)
+
+- Django and Django REST Framework
+- FastAPI asynchronous applications
+- SQLAlchemy and Alembic
+- Celery task processing
+- Async database operations
+- Authentication, authorization, and RBAC
+- Microservices and API architecture
+
+### Frontend Engineering
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap)
+
+### Databases & Data Infrastructure
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+
+**Additional Database Technologies**
+
+- PostgreSQL and advanced query optimization
+- ClickHouse analytical databases
+- Redis Cluster and caching architectures
+- pgvector and vector similarity search
+- MongoDB document databases
+- MySQL and SQLite
+- SQLAlchemy and asyncpg
+- PgBouncer connection pooling
+- Apache Iceberg and S3-based data architecture
+
+### Messaging, Streaming & Event-Driven Systems
+
+![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq)
+![Redpanda](https://img.shields.io/badge/Redpanda-FF4B4B?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis_Streams-DC382D?style=flat-square&logo=redis)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square)
+
+- NATS JetStream
+- Apache Kafka
+- RabbitMQ
+- Redpanda
+- Redis Cluster
+- Redis Streams
+- WebSockets
+- Event-driven microservices
+- Distributed messaging and event processing
+- Real-time data ingestion
+
+### Networking, Proxies & Communication
+
+![HAProxy](https://img.shields.io/badge/HAProxy-106DAF?style=flat-square)
+![Envoy](https://img.shields.io/badge/Envoy_Proxy-AC6199?style=flat-square)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc)
+![Protobuf](https://img.shields.io/badge/Protocol_Buffers-4285F4?style=flat-square)
+
+- HAProxy load balancing
+- Envoy Proxy
+- Nginx
+- HTTP/HTTPS
+- gRPC and Protobuf
+- WebSocket communication
+- Reverse proxy architectures
+- Connection pooling and traffic management
+
+### AI, Machine Learning & LLM Infrastructure
 
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
 
-**Messaging & Real-Time**
+- Retrieval-Augmented Generation (RAG)
+- LLM integration and AI agents
+- Vector databases and semantic search
+- Embeddings and document retrieval
+- Ollama and local LLM inference
+- OpenAI, Anthropic, Groq
+- vLLM and model serving
+- BERT and NLP
+- XGBoost and Deep Neural Networks
+- KNN and recommendation systems
+- Hugging Face and scikit-learn
 
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logoColor=white)
+### Cloud, DevOps & Infrastructure
 
-**Cloud & Infrastructure**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins)
+![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo)
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazon-s3&logoColor=white)
+**Cloud Platforms**
 
-**Security & Testing**
+- AWS EC2
+- AWS RDS
+- AWS S3
+- DigitalOcean Droplets
+- DigitalOcean Spaces
+- Vercel
+- AWS Amplify
 
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=json-web-tokens&logoColor=white)
-![OAuth2](https://img.shields.io/badge/OAuth2-EB5424?style=flat-square&logo=auth0&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+**Infrastructure & Automation**
+
+- Docker and Docker Compose
+- Kubernetes and Minikube
+- Terraform
+- GitHub Actions
+- Jenkins and ArgoCD
+- Linux and systemd
+- HAProxy and Nginx
+- CI/CD pipelines
+- SSL/TLS and Certbot
+- Server administration and optimization
+
+### Web Scraping & Data Engineering
+
+- Rust-based web crawlers
+- Tokio concurrent processing
+- Reqwest HTTP clients
+- Scraper and HTML extraction
+- Playwright browser automation
+- Robots.txt compliance
+- Distributed crawling
+- Large-scale domain processing
+- ETL and data ingestion
+- ClickHouse analytics pipelines
+- Google Search and SERP data processing
+
+### Security, Authentication & Testing
+
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens)
+![OAuth2](https://img.shields.io/badge/OAuth2-EB5424?style=flat-square)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium)
+
+- JWT and OAuth2
+- RBAC and permission systems
+- CSRF protection
+- Custom authentication middleware
+- Pytest
+- Selenium
+- API testing
+- Secure API architecture
+
+---
+
+## Featured Projects
+
+### NCode — Privacy-First AI Code Editor
+
+[GitHub Repository](https://github.com/knand4930/ncode)
+
+A cross-platform desktop IDE combining a VS Code-like editing experience with an integrated AI assistant.
+
+**Technology:** Rust · Tauri · React · TypeScript · Python · Ollama · RAG
+
+Features:
+- Local and cloud LLM integration
+- AI-powered code assistance
+- RAG over codebases
+- Agent and Architect modes
+- Offline-first architecture
+- Cross-platform desktop support
+
+### Rankyfy — AI-Powered SEO Platform
+
+[Website](https://rankyfy.com/)
+
+An SEO and agency management platform inspired by SEMrush and Ahrefs.
+
+**Technology:** Python · Django · FastAPI · PostgreSQL · ClickHouse · Redis · React · Next.js · AI/LLM
+
+Features:
+- Website crawling and technical SEO audits
+- Keyword research and rank tracking
+- Competitor analysis
+- AI content generation
+- Search visibility analytics
+- Agency management and reporting
+- Large-scale SEO data processing
+
+### Real-Time Trading Infrastructure
+
+Real-time trading and charting architecture for financial instruments.
+
+**Technology:** Rust · Tokio · Axum · WebSockets · Protobuf · NATS JetStream · Kafka · Redis · PostgreSQL · ClickHouse
+
+Features:
+- Real-time market data processing
+- WebSocket-based market updates
+- Candle aggregation and charting
+- Event-driven trading architecture
+- High-performance backend services
+- Analytical data storage
+
+### Large-Scale Web Scraping Infrastructure
+
+Distributed crawling and data extraction architecture for large domain datasets.
+
+**Technology:** Rust · Tokio · Reqwest · Axum · ClickHouse · PostgreSQL · Redis
+
+Features:
+- Concurrent domain crawling
+- HTML extraction and parsing
+- Domain and backlink storage
+- SERP data ingestion
+- Scalable data processing
+- Anti-bot and browser automation fallback
+
+### FastAPI Authentication
+
+[GitHub Repository](https://github.com/knand4930/fastapi-authentication)
+
+Production-oriented modular authentication system.
+
+**Technology:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · JWT · OAuth2
+
+### Django Activity Log JWT
+
+[GitHub Repository](https://github.com/knand4930/django-activitylog-jwt)
+
+A pluggable Django activity logging extension published on PyPI.
+
+**Technology:** Python · Django · JWT · Middleware
+
+---
+
+## PyPI Open Source Packages
+
+**[django-activitylog-jwt](https://pypi.org/project/django-activitylog-jwt/)**
+
+A configurable Django activity logging system supporting authenticated user activity tracking, request/response lifecycle logging, and audit history.
+
+```bash
+pip install django-activitylog-jwt
+```
+
+---
+
+## Systems & Engineering Experience
+
+| Domain | Systems |
+|---|---|
+| SEO | Large-scale SEO analytics, crawlers, backlink processing |
+| Finance | Real-time trading, market data, charting infrastructure |
+| AI | RAG systems, LLM-powered applications, AI agents |
+| SaaS | Multi-tenant platforms, subscriptions, RBAC |
+| Real Estate | Property search and conversational recommendations |
+| Travel | Travel marketplaces and management systems |
+| HR | Workforce management, attendance, task systems |
+| Infrastructure | Distributed ingestion, monitoring, automation |
+
+---
+
+## Architecture Principles
+
+- **Performance First:** Use Rust and asynchronous architectures where throughput and latency matter.
+- **Distributed by Design:** Build event-driven systems with appropriate messaging infrastructure.
+- **Data at Scale:** Design efficient analytical and transactional storage architectures.
+- **Async Everywhere:** Leverage Tokio, asyncio, asyncpg, and asynchronous processing.
+- **Protocol Efficiency:** Use gRPC and Protocol Buffers where efficient service communication is required.
+- **Infrastructure Control:** Prefer scalable, manageable infrastructure with minimal unnecessary dependencies.
+- **Security in Layers:** Implement authentication, authorization, RBAC, and auditing.
+- **Production Readiness:** Focus on reliability, observability, deployment automation, and maintainability.
 
 ---
 
@@ -121,189 +365,43 @@ Data Pipelines           ██████████████████�
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=knand4930&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&include_all_commits=true&title_color=e94560&icon_color=e94560"/>
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knand4930&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8&title_color=e94560"/>
+<img height="175em" src="https://github-readme-stats.vercel.app/api?username=knand4930&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&include_all_commits=true"/>
+
+<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knand4930&layout=compact&theme=midnight-purple&hide_border=true&langs_count=10"/>
+
+<img src="https://streak-stats.demolab.com?user=knand4930&theme=midnight-purple&hide_border=true" width="49%"/>
 
 </div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=knand4930&theme=midnight-purple&hide_border=true&ring=e94560&fire=e94560&currStreakLabel=e94560" width="49%"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=knand4930&theme=react-dark&hide_border=true&area=true&color=e94560&line=e94560&point=ffffff" width="100%"/>
-
-</div>
-
----
-
-## Featured Projects
-
-### [NCode](https://github.com/knand4930/ncode) — Privacy-First AI Code Editor
-
-A cross-platform desktop IDE combining a VS Code-like editing experience with a fully integrated AI assistant. Runs **entirely offline** with local LLMs via Ollama, or optionally connects to cloud providers. Code never leaves your machine unless you choose.
-
-[![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust)](https://github.com/knand4930/ncode)
-[![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)](https://github.com/knand4930/ncode)
-[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://github.com/knand4930/ncode)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/knand4930/ncode)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/knand4930/ncode)
-[![Release](https://img.shields.io/github/v/release/knand4930/ncode?style=flat-square&color=e94560)](https://github.com/knand4930/ncode/releases)
-
-| Feature | Detail |
-|---------|--------|
-| Editor | Monaco (VS Code engine) · multi-tab · file explorer · integrated terminal |
-| AI Modes | Chat · Think · Agent · Bug Hunt · Architect |
-| LLM Providers | Ollama · OpenAI · Anthropic · Groq · AirLLM · vLLM |
-| Advanced AI | RAG over codebase · diff preview · change history with rollback |
-| Platforms | Linux · macOS · Windows |
-
----
-
-### [fastapi-authentication](https://github.com/knand4930/fastapi-authentication)
-
-Production-ready modular authentication system — JWT, OAuth2, custom middleware, Alembic migrations, PostgreSQL.
-
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://github.com/knand4930/fastapi-authentication)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/knand4930/fastapi-authentication)
-[![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=json-web-tokens&logoColor=white)](https://github.com/knand4930/fastapi-authentication)
-[![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=flat-square)](https://github.com/knand4930/fastapi-authentication)
-
----
-
-### [django-activitylog-jwt](https://github.com/knand4930/django-activitylog-jwt)
-
-Django extension for complete authenticated user activity logging — pluggable, customizable, and published on PyPI.
-
-[![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)](https://github.com/knand4930/django-activitylog-jwt)
-[![PyPI](https://img.shields.io/badge/PyPI-Published-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/django-activitylog-jwt/)
-
----
-
-## PyPI Package
-
-<div align="center">
-
-**[django-activitylog-jwt](https://pypi.org/project/django-activitylog-jwt/)**
-
-[![PyPI version](https://img.shields.io/pypi/v/django-activitylog-jwt?style=flat-square&color=3775A9)](https://pypi.org/project/django-activitylog-jwt/)
-&nbsp;
-[![Monthly Downloads](https://img.shields.io/pypi/dm/django-activitylog-jwt?style=flat-square&color=0a9edc&label=downloads/month)](https://pypi.org/project/django-activitylog-jwt/)
-&nbsp;
-[![Python versions](https://img.shields.io/pypi/pyversions/django-activitylog-jwt?style=flat-square)](https://pypi.org/project/django-activitylog-jwt/)
-&nbsp;
-[![License](https://img.shields.io/pypi/l/django-activitylog-jwt?style=flat-square&color=green)](https://pypi.org/project/django-activitylog-jwt/)
-
-</div>
-
-A secure, pluggable activity logging system for Django applications. Tracks every authenticated user action with full request/response lifecycle visibility and JWT-based identity handling.
-
-```python
-pip install django-activitylog-jwt
-```
-
-```python
-# settings.py
-INSTALLED_APPS    = [..., 'activitylog']
-MIDDLEWARE        = [..., 'activitylog.middleware.ActivityLogMiddleware']
-```
-
-**What it provides:**
-- Request/response lifecycle tracking across all authenticated endpoints
-- Per-user activity audit logs with timestamps and metadata
-- JWT-based user identity extraction without additional dependencies
-- Configurable log storage, filtering, and retention per project
-
----
-
-## Systems Built
-
-A selection of production systems demonstrating cross-domain engineering depth:
-
-| Domain | System | Highlights |
-|--------|--------|------------|
-| 🏠 Real Estate | Property Search Chatbot | Geo-based recommendations, conversational AI, pgvector similarity search |
-| 📈 Finance | Trading Dashboard | Real-time Forex/crypto/stocks, Kafka streams, WebSocket push updates |
-| 🔍 SEO | Analytics Platform | SEMrush-style crawling, Google Search Console & Analytics APIs, competitor analysis |
-| 🤖 AI | RAG Chatbot over SQL | Text + media retrieval, LLM-powered Q&A over structured databases |
-| 📋 HR | Task & Attendance System | Role-based access, workforce scheduling, bulk data reporting |
-| 📡 Monitoring | Domain Health Tracker | DNS, SSL, uptime monitoring; async Python; alerting pipelines |
-
----
-
-## AI & ML Capabilities
-
-**Models & Techniques**
-
-- **RAG (Retrieval-Augmented Generation)** — production pipelines over SQL and document stores
-- **BERT** — semantic search, document classification, NLP feature extraction
-- **XGBoost** — tabular prediction, anomaly detection, feature engineering
-- **Deep Neural Networks** — regression and multi-class classification pipelines
-- **KNN** — similarity-based recommendation systems
-- **pgvector** — vector similarity search directly on PostgreSQL
-- **Hugging Face** — model loading, inference, fine-tuning workflows
-- **LLM Integration** — OpenAI, Anthropic, Groq, Ollama (local inference)
-
-**Data at Scale**
-
-- Designed systems handling millions to billions of records
-- Cursor-based and keyset pagination for large dataset traversal
-- Kafka-backed distributed scraping and ingestion pipelines
-- ETL pipelines with preprocessing, validation, and structured loading
-
----
-
-## Architecture Principles
-
-These aren't just tools — they're how I approach every system:
-
-- **Scalability by default** — systems designed to grow, not retrofitted
-- **API-first design** — clean contracts before implementation
-- **Security in layers** — custom auth, CSRF protection, RBAC, activity auditing
-- **Async-first where it matters** — `asyncio`, `asyncpg`, async SQLAlchemy
-- **Minimal external dependencies** — build for control and longevity
-- **Cross-stack integration** — React + FastAPI + ML + Kafka + Kubernetes as one cohesive system
 
 ---
 
 ## Education
 
-**Bachelor of Science** — Magadh University, Bihar, India
+**Bachelor of Computer Applications (BCA)** — Magadh University, Bihar, India
 
 ---
 
 ## Recognition
 
-<div align="center">
-
-| 🏔️ Arctic Code Vault Contributor | 📦 Active PyPI Maintainer | 📁 87+ Public Repositories | ⭐ Open Source Contributor |
-|:---:|:---:|:---:|:---:|
-
-</div>
+- Arctic Code Vault Contributor
+- Active PyPI Maintainer
+- Open Source Contributor
+- 87+ Public GitHub Repositories
 
 ---
 
-## Get In Touch
+## Connect With Me
 
-<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nand-kishore-2091a8227/)
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nand-kishore-2091a8227/)
-&nbsp;&nbsp;
-[![PyPI](https://img.shields.io/badge/View_PyPI_Packages-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/user/knand4930/)
-&nbsp;&nbsp;
-[![GitHub](https://img.shields.io/badge/Browse_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/knand4930?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/knand4930)
 
-</div>
+[![PyPI](https://img.shields.io/badge/PyPI-Packages-3775A9?style=for-the-badge&logo=pypi)](https://pypi.org/user/knand4930/)
 
 ---
 
 <div align="center">
 
-<sub>*"Code with purpose, scale with precision, and automate everything."*</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,50:16213e,100:1a1a2e&height=100&section=footer" width="100%"/>
+*"Engineer for performance. Architect for scale. Build for the future."*
 
 </div>
