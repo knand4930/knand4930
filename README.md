@@ -368,12 +368,12 @@ MIDDLEWARE     = [..., 'activitylog.middleware.ActivityLogMiddleware']
 
 <div align="center">
 
-<img height="175em" alt="Nand Kishore GitHub stats" src="https://github-readme-stats.vercel.app/api?username=knand4930&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&include_all_commits=true&title_color=e94560&icon_color=e94560"/>
-<img height="175em" alt="Nand Kishore top programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knand4930&layout=compact&theme=midnight-purple&hide_border=true&langs_count=10&title_color=e94560"/>
+<img height="175" alt="Nand Kishore GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=knand4930&theme=radical"/>
+<img height="175" alt="Nand Kishore top programming languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=knand4930&theme=radical"/>
 
 <img alt="Nand Kishore GitHub contribution streak" src="https://streak-stats.demolab.com?user=knand4930&theme=midnight-purple&hide_border=true&ring=e94560&fire=e94560&currStreakLabel=e94560" width="49%"/>
 
-<img alt="Nand Kishore GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=knand4930&theme=react-dark&hide_border=true&area=true&color=e94560&line=e94560&point=ffffff" width="100%"/>
+<img width="100%" alt="Nand Kishore GitHub activity graph" src="https://ghchart.rshah.org/e94560/knand4930"/>
 
 </div>
 
