@@ -4,7 +4,7 @@
 
 # Nand Kishore — Software Engineer · Full Stack Developer · AI Systems Engineer
 
-**Backend Engineer · Rust Developer · Python Developer · Distributed Systems · LLM & RAG Engineer — India**
+**Backend Engineer · Rust Developer · Python Developer · Distributed Systems · LLM & RAG Engineer**
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=1000&color=e94560&center=true&vCenter=true&width=720&lines=Rust+%7C+Axum+%7C+Tokio+%7C+NATS+JetStream+%7C+ClickHouse;Python+%7C+FastAPI+%7C+Django+%7C+Kafka+%7C+Kubernetes;RAG+Systems+%7C+LLM+Integration+%7C+AI+Agents;Distributed+Systems+%7C+Real-Time+Data+Infrastructure;Open+Source+Author+%7C+PyPI+Maintainer)](https://git.io/typing-svg)
 
@@ -22,7 +22,7 @@
 
 ## About Me — Software Engineer, Full Stack Developer & AI Systems Engineer
 
-I'm **Nand Kishore**, a **Software Engineer** from India working as a **Full Stack Developer** and **AI Systems Engineer**. I design and build backend systems, full stack web applications, and AI/LLM products end to end, specializing in high-performance backend engineering, distributed systems, real-time data infrastructure, and production-grade AI integration.
+I'm **Nand Kishore**, a **Software Engineer**, **Full Stack Developer** and **AI Systems Engineer**. I design and build backend systems, full stack web applications, and AI/LLM products end to end, specializing in high-performance backend engineering, distributed systems, real-time data infrastructure, and production-grade AI integration.
 
 I build scalable systems in **Rust** and **Python** — from high-throughput APIs and microservices to event-driven architectures, large-scale data pipelines processing billions of records, and LLM-powered applications. My work spans the full stack: secure REST and gRPC APIs, real-time streaming systems, analytical data stores, cloud-native infrastructure, and intelligent document processing.
 
@@ -381,7 +381,7 @@ MIDDLEWARE     = [..., 'activitylog.middleware.ActivityLogMiddleware']
 
 ## Education & Recognition
 
-**Bachelor of Computer Applications (BCA)** — Magadh University, Bihar, India
+**Bachelor of Computer Applications (BCA)** — Magadh University
 
 <div align="center">
 
@@ -394,7 +394,7 @@ MIDDLEWARE     = [..., 'activitylog.middleware.ActivityLogMiddleware']
 
 ## Hire Me / Get In Touch
 
-Open to **Software Engineer**, **Full Stack Developer**, **Backend Engineer**, and **AI Systems Engineer** roles, remote or in India, as well as freelance and consulting work on backend, AI/LLM, and distributed systems projects.
+Open to **Software Engineer**, **Full Stack Developer**, **Backend Engineer**, and **AI Systems Engineer** roles, as well as freelance and consulting work on backend, AI/LLM, and distributed systems projects.
 
 <div align="center">
 
