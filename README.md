@@ -28,7 +28,7 @@ I build scalable systems in **Rust** and **Python** — from high-throughput API
 
 I contribute to open source and maintain published PyPI packages used in production.
 
-> **Currently building** [NCode](https://github.com/knand4930/ncode) — a privacy-first AI code editor with local (Ollama) + cloud LLM support, built with Rust, Tauri, React, and Python.
+> **Currently building** [RStratix](https://github.com/knand4930/RStratix) — messaging, event streaming, task queues and caching in one place, with a built-in web dashboard — and [NCode](https://github.com/knand4930/ncode) — a privacy-first AI code editor with local (Ollama) + cloud LLM support, built with Rust, Tauri, React, and Python.
 
 ---
 
@@ -61,6 +61,7 @@ Security & Auth          ██████████████████�
 **Languages**
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -172,6 +173,29 @@ Security & Auth          ██████████████████�
 ---
 
 ## Featured Projects — Full Stack, AI & Backend Engineering
+
+### [RStratix](https://github.com/knand4930/RStratix) — Messaging, Streaming, Queues & Cache
+
+Messaging, event streaming, task queues and caching in one place. Send messages, process live events, run background jobs and store fast-access data, all managed from a built-in web dashboard.
+
+[![C++](https://img.shields.io/badge/C%2B%2B23-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://github.com/knand4930/RStratix)
+[![Ubuntu PPA](https://img.shields.io/badge/Ubuntu_PPA-E95420?style=flat-square&logo=ubuntu&logoColor=white)](https://launchpad.net/~knand4930/+archive/ubuntu/rstratix)
+[![License](https://img.shields.io/badge/License-Apache_2.0-green?style=flat-square)](https://github.com/knand4930/RStratix)
+
+| Feature | Detail |
+|---------|--------|
+| Messaging | Publish/subscribe · wildcards · request/reply |
+| Streams | Durable event logs · consumer groups · replay |
+| Task queues | Acknowledgements · retries · dead letters · priorities · delays |
+| Cache | In-memory, works with Redis clients |
+| Platforms | Ubuntu 24.04 · 26.04 · 26.10 |
+
+```bash
+sudo add-apt-repository ppa:knand4930/rstratix
+sudo apt update && sudo apt install rstratix
+```
+
+---
 
 ### [NCode](https://github.com/knand4930/ncode) — Privacy-First AI Code Editor
 
